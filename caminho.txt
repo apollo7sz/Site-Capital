@@ -1,0 +1,17 @@
+Coloque todos os arquivos nesse diretorio para abrir o site em localhost
+
+C:\xampp\htdocs\loja
+
+1: crie uma pasta chamada: loja
+2: copie ou recorte os arquivos pra la 
+3: inicie o Apache e o MySQL no XAMPP
+4: Va em Admin no MySQL
+5: Crie um banco de dados com o nome s59972_lotusdb (opcional) mas bom criar manual, so que a gamemode ja cria altomaticamente.
+6: inicie a gamemode.
+7: acesse o site: http://localhost/loja/loja.php
+
+Caso for divulgar por favor deixe os creditos: Por - Apollo Tryhard em 07/02 - 03:37
+
+Conheça meu servidor Roleplay esta em desenvolvimento.
+Lotus Roleplay: https://discord.gg/mVdBSJrqBT
+
